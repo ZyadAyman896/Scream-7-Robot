@@ -14,6 +14,22 @@
 
 Scream-7-Robot is an interactive robotics project inspired by the Scream 7 character. The project brings together embedded systems, computer vision, camera-based tracking, and physical interaction to create a standalone experience.
 
+## Inspiration & Visual Concept
+
+The project takes inspiration from the visual identity of **Scream 7** and explores how that character-inspired idea could be translated into a physical, interactive robot. The AI-generated concept image below represents the creative direction of the project, while the film still shows the original visual inspiration.
+
+<p align="center">
+  <img src="Images/Screenshot%202026-10-05%20182433.png" alt="Scream 7 film visual inspiration" width="420">
+  <br>
+  <em>Visual inspiration from Scream 7</em>
+</p>
+
+<p align="center">
+  <img src="Images/Gemini_Generated_Image_diilr3diilr3diil.jpg" alt="AI-generated Scream 7-inspired robot concept" width="650">
+  <br>
+  <em>AI-generated concept for the robot</em>
+</p>
+
 ## Repository Contents
 
 - **[Firmware](Firmware/)** – Embedded firmware files.
